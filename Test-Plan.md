@@ -6,7 +6,7 @@ Manual testing of the retry mechanism for different server response codes.
 
 **Out of scope**
  
-UI of the extension, the efficiency of blocking ads, the user installation process, etc.
+UI of the extension, the efficiency of blocking ads, the extension installation process, etc.
 
 
 # Test scenarios 🕮
@@ -20,7 +20,7 @@ After recreating the following response codes, check if the specified following 
  
 ### 2xx response
 
-☑️ The request was sent 1x per hour.
+☑️ The request is sent 1x per hour.
 
 ☑️ The timestamp is updated to the current date.
 
@@ -42,9 +42,9 @@ After recreating the following response codes, check if the specified following 
 # Risk Management ⚠️
 
 ### Possible risks
-* Not enough workforce (QAs)
-* Too many bugs
-* Critical bugs that can not be fixed before the release
+* Not enough workforce (QAs).
+* Too many bugs (won`t be able to catch even the majority of them in a given time frame).
+* Critical bugs that can not be fixed before the release date.
 
 ### Possible solutions
 The release is prolonged.
@@ -52,7 +52,7 @@ The release is prolonged.
 
 # Missing info ❓
 
-* What is the timeline of the software release life cycle (how long is planned for the development, and testing…)?
+* What is the timeline of the software release life cycle (how long is planned for the development, and testing phase…)?
 * How many environments are there (production, staging, development, etc.)?
 * What tools will be used for testing, bug reporting, and other relevant activities?
 * How will bugs be reported (issue description template), to whom, and what each bug report needs to be accompanied by (milestone, severity, tag, added to which project)?
@@ -62,6 +62,3 @@ The release is prolonged.
 * Does testing include also automation tests? Which ones, what is the coverage?
 * Where are JSON requests performed and which tools are used for that (Postman, curl commands)?
 * What is the scope of all the server responses that should be tested?
-
-
-
